@@ -3,7 +3,10 @@
 Integrated AM Simulation Code in CMSSW
 
 First build a stable working area following the recipe here:
-https://gist.github.com/jiafulow/328683807ab2590b43d2
+
+https://gist.github.com/jiafulow/328683807ab2590b43d2  (PART I)
+
+
 
 For Input Track Trigger Ntuples, they are available on lxplus eos (all for trigger tower 27):
 * Min Bias Gen SIM for PU Mixing are taking using the Z2Star Tune Ntuples from the TTI group: 
