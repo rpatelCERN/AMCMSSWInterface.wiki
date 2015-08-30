@@ -9,4 +9,4 @@ For Input Track Trigger Ntuples, they are available on lxplus eos (all for trigg
 * Min Bias Gen SIM for PU Mixing are taking using the Z2Star Tune Ntuples from the TTI group: 
   * /store/group/dpg_trigger/comm_trigger/L1TrackTrigger/620_SLHC10/Extended2023TTI/MinBias
 * Muons (noPU and PU140): /eos/cms/store/user/rpatel/MuonTT/  
-  * Generated with these executables: 
+  * Generated with these executables: pset_SingleMuon_ttMuonsNoPU.py  pset_SingleMuon_ttMuonsPU140.py
