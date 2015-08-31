@@ -13,8 +13,11 @@ git clone -b production_v1 https://github.com/rpatelCERN/LinearizedTrackFit.git
 git clone https://github.com/rpatelCERN/SLHCL1TrackTriggerSimulations.git
 
 cd SLHCL1TrackTriggerSimulations
+
 git checkout v2.CMSSW
+
 cd ../
+
 
 git clone https://github.com/rpatelCERN/AMCMSSWInterface.git
 
