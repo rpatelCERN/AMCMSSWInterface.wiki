@@ -21,7 +21,9 @@ cd ../
 
 git clone https://github.com/rpatelCERN/AMCMSSWInterface.git
 
-
+Finally just remove the directory from Jia Fu:
+rm -rf SLHCUpgradeSimulations
+git clone https://github.com/rpatelCERN/SLHCUpgradeSimulations.git
 
 
 
